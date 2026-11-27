@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101014">
+  <meta name="description" content="Deep Dark Interactive is an independent game development studio creating original interactive experiences.">
+  <title>Deep Dark Interactive</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #101014;
+      color: #e8e8e8;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      min-height: 76px;
+      padding: 20px 8%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #29292e;
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: 900;
+      letter-spacing: 4px;
+    }
+
+    .logo span {
+      color: #8e2935;
+    }
+
+    nav {
+      display: flex;
+      gap: 25px;
+    }
+
+    nav a {
+      color: #aaa;
+      text-decoration: none;
+      font-size: 13px;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    .hero {
+      min-height: 600px;
+      padding: 140px 8%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background:
+        linear-gradient(90deg, #101014 15%, rgba(16,16,20,.75)),
+        radial-gradient(ellipse at 80% 50%, #39171e, #101014 65%);
+    }
+
+    .eyebrow {
+      color: #a83b48;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 4px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(48px, 9vw, 100px);
+      line-height: 0.95;
+      letter-spacing: -4px;
+      max-width: 850px;
+    }
+
+    .hero p {
+      color: #aaa;
+      max-width: 520px;
+      margin-top: 28px;
+      font-size: 17px;
+    }
+
+    .section {
+      padding: 100px 8%;
+      border-top: 1px solid #29292e;
+    }
+
+    .section-label {
+      color: #a83b48;
+      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    h2 {
+      font-size: clamp(30px, 5vw, 48px);
+      margin-bottom: 20px;
+    }
+
+    .description {
+      color: #aaa;
+      max-width: 650px;
+    }
+
+    .project {
+      margin-top: 40px;
+      padding: 45px;
+      background: #19191f;
+      border: 1px solid #33333a;
+      border-left: 3px solid #8e2935;
+    }
+
+    .project h3 {
+      font-size: 36px;
+      letter-spacing: 2px;
+    }
+
+    .status {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 5px 12px;
+      border: 1px solid #71303a;
+      color: #d17b85;
+      font-size: 11px;
+      letter-spacing: 2px;
+    }
+
+    footer {
+      padding: 35px 8%;
+      border-top: 1px solid #29292e;
+      color: #777;
+      font-size: 12px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    footer a {
+      color: #aaa;
+      text-decoration: none;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav {
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+
+      .hero {
+        min-height: 500px;
+        padding: 100px 8%;
+      }
+
+      .section {
+        padding: 70px 8%;
+      }
+
+      .project {
+        padding: 25px;
+      }
+
+      footer {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">DD<span>I</span></div>
+
+    <nav>
+      <a href="#home">HOME</a>
+      <a href="#games">GAMES</a>
+      <a href="#about">ABOUT</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="eyebrow">INDEPENDENT GAME DEVELOPMENT</div>
+      <h1>DEEP DARK<br>INTERACTIVE.</h1>
+      <p>
+        Creating original interactive experiences
+        and exploring unconventional worlds.
+      </p>
+    </section>
+
+    <section class="section" id="games">
+      <div class="section-label">OUR PROJECTS</div>
+      <h2>Games</h2>
+      <p class="description">
+        Our games are built around original concepts,
+        immersive environments, and memorable experiences.
+      </p>
+
+      <div class="project">
+        <div class="section-label">CURRENT PROJECT</div>
+        <h3>THE HOLLOW</h3>
+        <p class="description">
+          An open-ended horror survival adventure.
+          Explore what lies beneath, uncover its secrets,
+          and survive the unknown.
+        </p>
+        <div class="status">IN DEVELOPMENT</div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-label">WHO WE ARE</div>
+      <h2>About the Studio</h2>
+      <p class="description">
+        Deep Dark Interactive is an independent game
+        development studio focused on creating original
+        interactive experiences. We aim to build distinctive
+        worlds and games that leave an impression.
+      </p>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="section-label">GET IN TOUCH</div>
+      <h2>Contact</h2>
+      <p class="description">
+        For studio inquiries and development updates:
+        <br><br>
+        <a href="mailto:deepdarkinteractive.ddi@gmail.com"
+           style="color:#d17b85">
+          deepdarkinteractive.ddi@gmail.com
+        </a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Deep Dark Interactive</span>
+    <span>Independent Game Development</span>
+  </footer>
+</body>
+        </html>
+        
