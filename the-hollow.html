@@ -137,6 +137,41 @@
       font-size: 14px;
     }
 
+    /* SCREENSHOTS AND MEDIA */
+
+    .gallery {
+      margin-top: 35px;
+    }
+
+    .screenshot {
+      background: #17171c;
+      border: 1px solid #303037;
+      padding: 10px;
+      overflow: hidden;
+    }
+
+    .screenshot img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 750px;
+      object-fit: contain;
+    }
+
+    .screenshot-caption {
+      padding: 18px 12px 12px;
+    }
+
+    .screenshot-caption h3 {
+      font-size: 19px;
+      margin-bottom: 5px;
+    }
+
+    .screenshot-caption p {
+      color: #999;
+      font-size: 14px;
+    }
+
     .development {
       background: #111115;
     }
@@ -218,6 +253,31 @@
         <div class="feature">
           <h3>Discovery</h3>
           <p>Uncover secrets and learn more about the world below.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="label">VISUALS</div>
+      <h2>Screenshots & Media</h2>
+      <p class="text">
+        A look into the world of The Hollow.
+      </p>
+
+      <div class="gallery">
+        <div class="screenshot">
+          <img
+            src="images/pit-monster-cinematic.jpg"
+            alt="Cinematic view of the Pit Monster in The Hollow"
+            loading="lazy"
+          >
+
+          <div class="screenshot-caption">
+            <h3>The Pit Monster</h3>
+            <p>
+              Something ancient lurks beneath the abandoned mine.
+            </p>
+          </div>
         </div>
       </div>
     </section>
